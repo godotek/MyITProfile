@@ -51,6 +51,7 @@ https://www.figma.com/design/bTmPvWnJBrsCT1WTPdevkX/%D0%A1%D0%BE%D0%B2%D0%BC%D0%
 |  |--CSS
 |  |--JS
 |  |--Прочие HTML файлы
+|index.html
 |README.md
 ```
 
@@ -59,7 +60,7 @@ https://www.figma.com/design/bTmPvWnJBrsCT1WTPdevkX/%D0%A1%D0%BE%D0%B2%D0%BC%D0%
 ## 👁Куда смотреть в первую очередь :
 
 ### Что ищешь | Где лежит |
-### index.html | MyItProfile/front/index.html |
+### index.html | MyItProfile/index.html |
 ### анализ ЦА | MyItProfile/analysis/Анализ ЦА |
 ### UI Kit | MyItProfile/design/UI Kit |
 
