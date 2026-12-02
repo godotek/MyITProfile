@@ -5,10 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Расписание занятий студента IT Moscow на неделю: пары, аудитории и перемены.">
     <title>Расписание | IT Moscow</title>
-    <link rel="icon" href="data:,">
-    <link rel="stylesheet" href="./css/style.css">
-    <script src="./js/site-data.js" defer></script>
-    <script src="./js/script.js" defer></script>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
 <body>
 
@@ -41,38 +40,38 @@
             <h2>Понедельник</h2>
 
             <div class="week-lesson">
-                <div class="week-time"><span>9:30-11:00</span><span class="week-subject">История<small>403 каб.</small></span><div class="week-tasks"><p class="task-group"><span class="task-label">К ознакомлению:</span><span class="task-items"><span class="task-item"><b>1</b> <span class="task-study">для изучения</span></span> <span class="task-item"><b>3</b> <span class="task-do">для выполнения</span></span></span></p><p class="task-group"><span class="task-label">Домашнее задание:</span><span class="task-items"><span class="task-item"><b>3</b> <span class="task-study">для изучения</span></span></span></p></div><small class="lesson-break">Перемена:<br>11:00-11:30</small></div>
-                <button class="detail-button" type="button">Подробнее</button>
+                <div class="week-time"><span>9:30-11:00</span><span class="week-subject">История<small>403 каб.</small></span><small class="lesson-break">Перемена:<br>11:00-11:30</small></div>
+                <button class="detail-button" type="button" data-message="История, 403 каб.">Подробнее</button>
             </div>
 
             <div class="week-lesson">
-                <div class="week-time"><span>11:30-13:00</span><span class="week-subject">Английский<small>313 каб.</small></span><div class="week-tasks"><p class="task-group"><span class="task-label">К ознакомлению:</span><span class="task-items"><span class="task-item"><b>1</b> <span class="task-study">для изучения</span></span></span></p><p class="task-group"><span class="task-label">Домашнее задание:</span><span class="task-items"><span class="task-item"><b>3</b> <span class="task-study">для изучения</span></span></span></p></div><small class="lesson-break">Перемена:<br>13:00-13:20</small></div>
-                <button class="detail-button" type="button">Подробнее</button>
+                <div class="week-time"><span>11:30-13:00</span><span class="week-subject">Английский<small>313 каб.</small></span><small class="lesson-break">Перемена:<br>13:00-13:20</small></div>
+                <button class="detail-button" type="button" data-message="Английский, 313 каб.">Подробнее</button>
             </div>
 
             <div class="week-lesson">
-                <div class="week-time"><span>13:20-14:50</span><span class="week-subject">Веб-разработка<small>120 каб.</small></span><div class="week-tasks"><p class="task-group"><span class="task-label">К ознакомлению:</span><span class="task-items"><span class="task-item"><b>2</b> <span class="task-study">для изучения</span></span></span></p><p class="task-group"><span class="task-label">Домашнее задание:</span><span class="task-items"><span class="task-item"><b>3</b> <span class="task-study">для изучения</span></span></span></p></div></div>
-                <button class="detail-button" type="button">Подробнее</button>
+                <div class="week-time"><span>13:20-14:50</span><span class="week-subject">Веб-разработка<small>120 каб.</small></span></div>
+                <button class="detail-button" type="button" data-message="Веб-разработка, 120 каб.">Подробнее</button>
             </div>
 
         </article>
 
-        <article class="week-card is-today">
+        <article class="week-card">
             <h2>Вторник</h2>
 
             <div class="week-lesson">
-                <div class="week-time"><span>9:30-11:00</span><span class="week-subject">История<small>403 каб.</small></span><div class="week-tasks"><p class="task-group"><span class="task-label">К ознакомлению:</span><span class="task-items"><span class="task-item"><b>2</b> <span class="task-study">для изучения</span></span></span></p><p class="task-group"><span class="task-label">Домашнее задание:</span><span class="task-items"><span class="task-item"><b>3</b> <span class="task-study">для изучения</span></span></span></p></div><small class="lesson-break">Перемена:<br>11:00-11:30</small></div>
-                <button class="detail-button" type="button">Подробнее</button>
+                <div class="week-time"><span>9:30-11:00</span><span class="week-subject">История<small>403 каб.</small></span><small class="lesson-break">Перемена:<br>11:00-11:30</small></div>
+                <button class="detail-button" type="button" data-message="История, 403 каб.">Подробнее</button>
             </div>
 
             <div class="week-lesson">
-                <div class="week-time"><span>11:30-13:00</span><span class="week-subject">Русский язык<small>313 каб.</small></span><div class="week-tasks"><p class="task-group"><span class="task-label">К ознакомлению:</span><span class="task-items"><span class="task-item"><b>1</b> <span class="task-study">для изучения</span></span></span></p><p class="task-group"><span class="task-label">Домашнее задание:</span><span class="task-items"><span class="task-item"><b>1</b> <span class="task-study">для изучения</span></span> <span class="task-item"><b>1</b> <span class="task-do">для выполнения</span></span></span></p></div><small class="lesson-break">Перемена:<br>13:00-13:20</small></div>
-                <button class="detail-button" type="button">Подробнее</button>
+                <div class="week-time"><span>11:30-13:00</span><span class="week-subject">Русский язык<small>313 каб.</small></span><small class="lesson-break">Перемена:<br>13:00-13:20</small></div>
+                <button class="detail-button" type="button" data-message="Русский язык, 313 каб.">Подробнее</button>
             </div>
 
-            <div class="week-lesson is-highlighted">
-                <div class="week-time"><span>13:20-14:50</span><span class="week-subject">Веб-разработка<small>120 каб.</small></span><div class="week-tasks"><p class="task-group"><span class="task-label">К ознакомлению:</span><span class="task-items"><span class="task-item"><b>2</b> <span class="task-study">для изучения</span></span> <span class="task-item"><b>3</b> <span class="task-do">для выполнения</span></span></span></p><p class="task-group"><span class="task-label">Домашнее задание:</span><span class="task-items"><span class="task-item"><b>2</b> <span class="task-study">для изучения</span></span></span></p></div><small class="lesson-now">Сейчас идет</small></div>
-                <button class="detail-button" type="button">Подробнее</button>
+            <div class="week-lesson">
+                <div class="week-time"><span>13:20-14:50</span><span class="week-subject">Веб-разработка<small>120 каб.</small></span><small class="lesson-now">Сейчас идет</small></div>
+                <button class="detail-button" type="button" data-message="Веб-разработка, 120 каб.">Подробнее</button>
             </div>
 
         </article>
@@ -81,18 +80,18 @@
             <h2>Среда</h2>
 
             <div class="week-lesson">
-                <div class="week-time"><span>9:30-11:00</span><span class="week-subject">История<small>403 каб.</small></span><div class="week-tasks"><p class="task-group"><span class="task-label">К ознакомлению:</span><span class="task-items"><span class="task-item"><b>1</b> <span class="task-study">для изучения</span></span> <span class="task-item"><b>2</b> <span class="task-do">для выполнения</span></span></span></p><p class="task-group"><span class="task-label">Домашнее задание:</span><span class="task-items"><span class="task-item"><b>2</b> <span class="task-study">для изучения</span></span></span></p></div><small class="lesson-break">Перемена:<br>11:00-11:30</small></div>
-                <button class="detail-button" type="button">Подробнее</button>
+                <div class="week-time"><span>9:30-11:00</span><span class="week-subject">История<small>403 каб.</small></span><small class="lesson-break">Перемена:<br>11:00-11:30</small></div>
+                <button class="detail-button" type="button" data-message="История, 403 каб.">Подробнее</button>
             </div>
 
             <div class="week-lesson">
-                <div class="week-time"><span>11:30-13:00</span><span class="week-subject">Веб-разработка<small>313 каб.</small></span><div class="week-tasks"><p class="task-group"><span class="task-label">К ознакомлению:</span><span class="task-items"><span class="task-item"><b>3</b> <span class="task-study">для изучения</span></span></span></p><p class="task-group"><span class="task-label">Домашнее задание:</span><span class="task-items"><span class="task-item"><b>1</b> <span class="task-study">для изучения</span></span></span></p></div><small class="lesson-break">Перемена:<br>13:00-13:20</small></div>
-                <button class="detail-button" type="button">Подробнее</button>
+                <div class="week-time"><span>11:30-13:00</span><span class="week-subject">Веб-разработка<small>313 каб.</small></span><small class="lesson-break">Перемена:<br>13:00-13:20</small></div>
+                <button class="detail-button" type="button" data-message="Веб-разработка, 313 каб.">Подробнее</button>
             </div>
 
             <div class="week-lesson">
-                <div class="week-time"><span>13:20-14:50</span><span class="week-subject">Веб-разработка<small>120 каб.</small></span><div class="week-tasks"><p class="task-group"><span class="task-label">К ознакомлению:</span><span class="task-items"><span class="task-item"><b>1</b> <span class="task-study">для изучения</span></span></span></p><p class="task-group"><span class="task-label">Домашнее задание:</span><span class="task-items"><span class="task-item"><b>2</b> <span class="task-study">для изучения</span></span> <span class="task-item"><b>1</b> <span class="task-do">для выполнения</span></span></span></p></div></div>
-                <button class="detail-button" type="button">Подробнее</button>
+                <div class="week-time"><span>13:20-14:50</span><span class="week-subject">Веб-разработка<small>120 каб.</small></span></div>
+                <button class="detail-button" type="button" data-message="Веб-разработка, 120 каб.">Подробнее</button>
             </div>
 
         </article>
@@ -101,18 +100,18 @@
             <h2>Четверг</h2>
 
             <div class="week-lesson">
-                <div class="week-time"><span>9:30-11:00</span><span class="week-subject">История<small>403 каб.</small></span><div class="week-tasks"><p class="task-group"><span class="task-label">К ознакомлению:</span><span class="task-items"><span class="task-item"><b>3</b> <span class="task-study">для изучения</span></span></span></p><p class="task-group"><span class="task-label">Домашнее задание:</span><span class="task-items"><span class="task-item"><b>3</b> <span class="task-study">для изучения</span></span> <span class="task-item"><b>3</b> <span class="task-do">для выполнения</span></span></span></p></div><small class="lesson-break">Перемена:<br>11:00-11:30</small></div>
-                <button class="detail-button" type="button">Подробнее</button>
+                <div class="week-time"><span>9:30-11:00</span><span class="week-subject">История<small>403 каб.</small></span><small class="lesson-break">Перемена:<br>11:00-11:30</small></div>
+                <button class="detail-button" type="button" data-message="История, 403 каб.">Подробнее</button>
             </div>
 
             <div class="week-lesson">
-                <div class="week-time"><span>11:30-13:00</span><span class="week-subject">Веб-разработка<small>313 каб.</small></span><div class="week-tasks"><p class="task-group"><span class="task-label">К ознакомлению:</span><span class="task-items"><span class="task-item"><b>2</b> <span class="task-study">для изучения</span></span> <span class="task-item"><b>2</b> <span class="task-do">для выполнения</span></span></span></p><p class="task-group"><span class="task-label">Домашнее задание:</span><span class="task-items"><span class="task-item"><b>1</b> <span class="task-study">для изучения</span></span> <span class="task-item"><b>3</b> <span class="task-do">для выполнения</span></span></span></p></div><small class="lesson-break">Перемена:<br>13:00-13:20</small></div>
-                <button class="detail-button" type="button">Подробнее</button>
+                <div class="week-time"><span>11:30-13:00</span><span class="week-subject">Веб-разработка<small>313 каб.</small></span><small class="lesson-break">Перемена:<br>13:00-13:20</small></div>
+                <button class="detail-button" type="button" data-message="Веб-разработка, 313 каб.">Подробнее</button>
             </div>
 
             <div class="week-lesson">
-                <div class="week-time"><span>13:20-14:50</span><span class="week-subject">Веб-разработка<small>120 каб.</small></span><div class="week-tasks"><p class="task-group"><span class="task-label">К ознакомлению:</span><span class="task-items"><span class="task-item"><b>3</b> <span class="task-study">для изучения</span></span></span></p><p class="task-group"><span class="task-label">Домашнее задание:</span><span class="task-items"><span class="task-item"><b>1</b> <span class="task-study">для изучения</span></span></span></p></div></div>
-                <button class="detail-button" type="button">Подробнее</button>
+                <div class="week-time"><span>13:20-14:50</span><span class="week-subject">Веб-разработка<small>120 каб.</small></span></div>
+                <button class="detail-button" type="button" data-message="Веб-разработка, 120 каб.">Подробнее</button>
             </div>
 
         </article>
@@ -121,18 +120,18 @@
             <h2>Пятница</h2>
 
             <div class="week-lesson">
-                <div class="week-time"><span>9:30-11:00</span><span class="week-subject">История<small>403 каб.</small></span><div class="week-tasks"><p class="task-group"><span class="task-label">К ознакомлению:</span><span class="task-items"><span class="task-item"><b>3</b> <span class="task-study">для изучения</span></span></span></p><p class="task-group"><span class="task-label">Домашнее задание:</span><span class="task-items"><span class="task-item"><b>2</b> <span class="task-study">для изучения</span></span></span></p></div><small class="lesson-break">Перемена:<br>11:00-11:30</small></div>
-                <button class="detail-button" type="button">Подробнее</button>
+                <div class="week-time"><span>9:30-11:00</span><span class="week-subject">История<small>403 каб.</small></span><small class="lesson-break">Перемена:<br>11:00-11:30</small></div>
+                <button class="detail-button" type="button" data-message="История, 403 каб.">Подробнее</button>
             </div>
 
             <div class="week-lesson">
-                <div class="week-time"><span>11:30-13:00</span><span class="week-subject">Веб-разработка<small>313 каб.</small></span><div class="week-tasks"><p class="task-group"><span class="task-label">К ознакомлению:</span><span class="task-items"><span class="task-item"><b>2</b> <span class="task-study">для изучения</span></span></span></p><p class="task-group"><span class="task-label">Домашнее задание:</span><span class="task-items"><span class="task-item"><b>3</b> <span class="task-study">для изучения</span></span></span></p></div><small class="lesson-break">Перемена:<br>13:00-13:20</small></div>
-                <button class="detail-button" type="button">Подробнее</button>
+                <div class="week-time"><span>11:30-13:00</span><span class="week-subject">Веб-разработка<small>313 каб.</small></span><small class="lesson-break">Перемена:<br>13:00-13:20</small></div>
+                <button class="detail-button" type="button" data-message="Веб-разработка, 313 каб.">Подробнее</button>
             </div>
 
             <div class="week-lesson">
-                <div class="week-time"><span>13:20-14:50</span><span class="week-subject">Веб-разработка<small>120 каб.</small></span><div class="week-tasks"><p class="task-group"><span class="task-label">К ознакомлению:</span><span class="task-items"><span class="task-item"><b>2</b> <span class="task-study">для изучения</span></span></span></p><p class="task-group"><span class="task-label">Домашнее задание:</span><span class="task-items"><span class="task-item"><b>1</b> <span class="task-study">для изучения</span></span></span></p></div></div>
-                <button class="detail-button" type="button">Подробнее</button>
+                <div class="week-time"><span>13:20-14:50</span><span class="week-subject">Веб-разработка<small>120 каб.</small></span></div>
+                <button class="detail-button" type="button" data-message="Веб-разработка, 120 каб.">Подробнее</button>
             </div>
 
         </article>
@@ -141,25 +140,20 @@
             <h2>Суббота <span>(Дистанционные занятия)</span></h2>
 
             <div class="week-lesson">
-                <div class="week-time"><span>9:30-11:00</span><span class="week-subject">История<small>403 каб.</small></span><div class="week-tasks"><p class="task-group"><span class="task-label">К ознакомлению:</span><span class="task-items"><span class="task-item"><b>1</b> <span class="task-study">для изучения</span></span></span></p><p class="task-group"><span class="task-label">Домашнее задание:</span><span class="task-items"><span class="task-item"><b>3</b> <span class="task-study">для изучения</span></span></span></p></div><small class="lesson-break">Перемена:<br>11:00-11:30</small></div>
-                <button class="detail-button" type="button">Подробнее</button>
+                <div class="week-time"><span>9:30-11:00</span><span class="week-subject">История<small>403 каб.</small></span><small class="lesson-break">Перемена:<br>11:00-11:30</small></div>
+                <button class="detail-button" type="button" data-message="История, 403 каб.">Подробнее</button>
             </div>
 
             <div class="week-lesson">
-                <div class="week-time"><span>11:30-13:00</span><span class="week-subject">Веб-разработка<small>313 каб.</small></span><div class="week-tasks"><p class="task-group"><span class="task-label">К ознакомлению:</span><span class="task-items"><span class="task-item"><b>3</b> <span class="task-study">для изучения</span></span> <span class="task-item"><b>3</b> <span class="task-do">для выполнения</span></span></span></p><p class="task-group"><span class="task-label">Домашнее задание:</span><span class="task-items"><span class="task-item"><b>2</b> <span class="task-study">для изучения</span></span></span></p></div><small class="lesson-break">Перемена:<br>13:00-13:20</small></div>
-                <button class="detail-button" type="button">Подробнее</button>
+                <div class="week-time"><span>11:30-13:00</span><span class="week-subject">Веб-разработка<small>313 каб.</small></span><small class="lesson-break">Перемена:<br>13:00-13:20</small></div>
+                <button class="detail-button" type="button" data-message="Веб-разработка, 313 каб.">Подробнее</button>
             </div>
 
             <div class="week-lesson">
-                <div class="week-time"><span>13:20-14:50</span><span class="week-subject">Веб-разработка<small>120 каб.</small></span><div class="week-tasks"><p class="task-group"><span class="task-label">К ознакомлению:</span><span class="task-items"><span class="task-item"><b>2</b> <span class="task-study">для изучения</span></span></span></p><p class="task-group"><span class="task-label">Домашнее задание:</span><span class="task-items"><span class="task-item"><b>1</b> <span class="task-study">для изучения</span></span></span></p></div></div>
-                <button class="detail-button" type="button">Подробнее</button>
+                <div class="week-time"><span>13:20-14:50</span><span class="week-subject">Веб-разработка<small>120 каб.</small></span></div>
+                <button class="detail-button" type="button" data-message="Веб-разработка, 120 каб.">Подробнее</button>
             </div>
 
-        </article>
-
-        <article class="week-card sunday-card">
-            <h2>Воскресенье</h2>
-            <p class="week-empty">Занятий нет</p>
         </article>
     </div>
 </section>

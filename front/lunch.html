@@ -5,10 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Меню столовой IT Moscow, стоимость обедов и баланс карты студента.">
     <title>Обеды | IT Moscow</title>
-    <link rel="icon" href="data:,">
-    <link rel="stylesheet" href="./css/style.css">
-    <script src="./js/site-data.js" defer></script>
-    <script src="./js/script.js" defer></script>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
 <body>
 
@@ -40,10 +39,11 @@
             <h2>Баланс: 298р.</h2>
             <button class="top-up-button" type="button" data-message="Пополнение баланса пока не подключено">Пополнить</button>
         </div>
+        
     </div>
     <h2 class="menu-title">Меню</h2>
     <div class="menu-grid">
-    <article class="menu-card " data-menu="italian">
+    <article class="menu-card ">
         <h2>Итальянское</h2>
         <div class="menu-items">
             <p><span>Пицца</span><small>300 гр.</small></p>
@@ -53,10 +53,10 @@
         </div>
         <div class="menu-divider"></div>
         <strong class="menu-total">320р.</strong>
-        <button class="menu-pay-button" type="button">Оплатить</button>
+        <button class="menu-pay-button" type="button" data-message="Оплата будет доступна после подключения платёжной системы">Оплатить</button>
     </article>
 
-    <article class="menu-card texture-pink" data-menu="american">
+    <article class="menu-card texture-pink">
         <h2>Американское</h2>
         <div class="menu-items">
             <p><span>Хот-дог</span><small>300 гр.</small></p>
